@@ -173,7 +173,12 @@ export function HospitalsScreen({ hospitals, patientLocation, onSelectHospital }
             >
               {/* Top Banner + Overlapping Logo Badge + Mint Distance Pill */}
               <div style={{ position: 'relative' }}>
-                <HospitalBannerArt variant={hospital.bannerVariant} height={106} />
+                <HospitalBannerArt
+                  variant={hospital.bannerVariant}
+                  imageUrl={hospital.imageUrl}
+                  alt={hospital.name}
+                  height={120}
+                />
 
                 <div
                   style={{

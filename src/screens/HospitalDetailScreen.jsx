@@ -63,7 +63,12 @@ export function HospitalDetailScreen({ hospital, onBack, onBookAppointment }) {
         {/* Top Blue Framed Banner */}
         <div style={{ position: 'relative', background: '#1967D2', padding: '10px 10px 0' }}>
           <div style={{ borderRadius: '14px 14px 0 0', overflow: 'hidden', position: 'relative' }}>
-            <HospitalBannerArt variant={hospital.bannerVariant} height={132} />
+            <HospitalBannerArt
+              variant={hospital.bannerVariant}
+              imageUrl={hospital.imageUrl}
+              alt={hospital.name}
+              height={138}
+            />
 
             {/* Overlapping White Hospital Title Card */}
             <div

@@ -63,6 +63,7 @@ export const HOSPITALS = [
       'Janani Suraksha Yojana',
     ],
     bannerVariant: 'rural-clinic',
+    imageUrl: '/images/hospitals/hospital-1.png',
     badgeType: 'cross',
     keywords: [
       'fever', 'cough', 'cold', 'flu', 'infection', 'injury', 'cut', 'wound', 'emergency',
@@ -101,6 +102,7 @@ export const HOSPITALS = [
       'Rashtriya Bal Swasthya',
     ],
     bannerVariant: 'maternal-care',
+    imageUrl: '/images/hospitals/hospital-3.jpg',
     badgeType: 'hands',
     keywords: [
       'pregnancy', 'pregnant', 'maternal', 'delivery', 'baby', 'child', 'pediatric', 'infant',
@@ -138,6 +140,7 @@ export const HOSPITALS = [
       'NCD Screening Support',
     ],
     bannerVariant: 'diagnostic-hub',
+    imageUrl: '/images/hospitals/hospital-2.jpg',
     badgeType: 'cross',
     keywords: [
       'blood test', 'xray', 'x-ray', 'ultrasound', 'usg', 'thyroid', 'diabetes', 'sugar',
@@ -177,6 +180,7 @@ export const HOSPITALS = [
       'Janani Suraksha Yojana',
     ],
     bannerVariant: 'block-hospital',
+    imageUrl: '/images/hospitals/hospital-1.png',
     badgeType: 'cross',
     keywords: [
       'asthma', 'breathing', 'shortness of breath', 'cough', 'tb', 'tuberculosis', 'pneumonia',
@@ -215,6 +219,7 @@ export const HOSPITALS = [
       'Senior Citizen Concession',
     ],
     bannerVariant: 'charitable-home',
+    imageUrl: '/images/hospitals/hospital-3.jpg',
     badgeType: 'hands',
     keywords: [
       'fracture', 'bone', 'joint', 'knee', 'arthritis', 'back pain', 'sprain', 'surgery',
@@ -252,6 +257,7 @@ export const HOSPITALS = [
       'Swasthya Sathi Cashless',
     ],
     bannerVariant: 'eye-care',
+    imageUrl: '/images/hospitals/hospital-2.jpg',
     badgeType: 'cross',
     keywords: [
       'eye', 'vision', 'blurry', 'cataract', 'glasses', 'red eye', 'conjunctivitis',
@@ -291,6 +297,7 @@ export const HOSPITALS = [
       'Janani Suraksha Yojana',
     ],
     bannerVariant: 'subdivisional',
+    imageUrl: '/images/hospitals/hospital-1.png',
     badgeType: 'cross',
     keywords: [
       'chest pain', 'heart', 'cardiology', 'stroke', 'paralysis', 'icu', 'serious', 'emergency',
@@ -327,6 +334,7 @@ export const HOSPITALS = [
       'NCD Chronic Care Support',
     ],
     bannerVariant: 'heart-center',
+    imageUrl: '/images/hospitals/hospital-2.jpg',
     badgeType: 'hands',
     keywords: [
       'heart', 'chest pain', 'palpitation', 'cardiology', 'ecg', 'echo', 'bp', 'hypertension',

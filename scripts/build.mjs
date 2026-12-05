@@ -10,6 +10,11 @@ const assetsDir = path.join(distDir, 'assets');
 
 fs.mkdirSync(assetsDir, { recursive: true });
 
+const publicDir = path.join(rootDir, 'public');
+if (fs.existsSync(publicDir)) {
+  fs.cpSync(publicDir, distDir, { recursive: true });
+}
+
 await esbuild.build({
   entryPoints: [path.join(rootDir, 'src', 'main.jsx')],
   bundle: true,

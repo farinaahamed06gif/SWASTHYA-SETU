@@ -204,7 +204,36 @@ export function RobotMascot({ size = 132 }) {
 /**
  * Clean, reliable SVG hospital campus illustrations for each small-town facility banner
  */
-export function HospitalBannerArt({ variant = 'rural-clinic', height = 112 }) {
+export function HospitalBannerArt({ variant = 'rural-clinic', imageUrl = '', alt = 'Hospital building', height = 112 }) {
+  const [imgError, setImgError] = React.useState(false);
+
+  if (imageUrl && !imgError) {
+    return (
+      <div style={{ position: 'relative', width: '100%', height, overflow: 'hidden', background: '#DBEAFE' }}>
+        <img
+          src={imageUrl}
+          alt={alt}
+          onError={() => setImgError(true)}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: 'center',
+            display: 'block',
+          }}
+        />
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            background: 'linear-gradient(180deg, rgba(15,23,42,0.04) 0%, rgba(15,23,42,0.22) 100%)',
+            pointerEvents: 'none',
+          }}
+        />
+      </div>
+    );
+  }
+
   const palettes = {
     'rural-clinic': { sky1: '#CFE6FC', sky2: '#E9F4FF', bldg: '#F8FBFF', accent: '#1967D2', roof: '#86D8AA' },
     'maternal-care': { sky1: '#D5ECFA', sky2: '#EFF9F4', bldg: '#FFFFFF', accent: '#2563EB', roof: '#7CD9A3' },
