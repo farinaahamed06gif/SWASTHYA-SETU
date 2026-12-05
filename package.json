@@ -1,0 +1,26 @@
+{
+  "name": "swasthya-setu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Swasthya Setu — Small-town healthcare web & mobile application for Chakpachuria, West Bengal",
+  "scripts": {
+    "dev": "node scripts/build.mjs && node server/index.js",
+    "dev:server": "node server/index.js",
+    "dev:client": "vite",
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "vite": "^6.0.5"
+  }
+}
