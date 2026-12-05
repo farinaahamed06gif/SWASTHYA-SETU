@@ -18,4 +18,4 @@ npm run build
 npm start
 ```
 
-Open `http://localhost:3001` in your browser.
+Open `https://swasthya-setu-app-xi.vercel.app` in your browser.
